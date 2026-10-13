@@ -1,8 +1,8 @@
 # Hi, I'm Weiran 👋
 
-I'm a **Human Sciences student at Waseda University** with a background in psychology, while also studying programming and software development at **42 Tokyo**.
+I'm a **Human Sciences student at Waseda University** studying **computing**, while also studying software development at **42 Tokyo**.
 
-I'm interested in the intersection of **technology, data, AI, and human behavior**, and I'm currently building my skills in C, Python, SQL, algorithms, and Linux.
+I'm interested in the intersection of **technology, data, AI, and human behavior**, drawing on my earlier training in psychology. I'm currently building my skills in **C, Python, SQL, algorithms, and Linux**.
 
 ## 🛠 Tech Stack
 
