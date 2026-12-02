@@ -1,19 +1,25 @@
+
 # Hi, I'm Weiran 👋
 
-I'm a **Human Sciences student at Waseda University** studying **computing**, while also studying software development at **42 Tokyo**.
+I'm a **Human Sciences student at Waseda University**, pursuing a minor in **Software Engineering** and studying software development at **42 Tokyo**.
 
-I'm interested in the intersection of **technology, data, AI, and human behavior**, drawing on my earlier training in psychology. I'm currently building my skills in **C, Python, SQL, algorithms, and Linux**.
+I'm currently working as a **Software Engineering Intern at an AI startup in Tokyo**, contributing to both frontend and backend development, feature implementation, and software maintenance.
+
+My interests include **backend development, AI/LLM applications, data engineering, and full-stack development**.
 
 ## 🛠 Tech Stack
 
 **Programming**  
-C · Python · SQL
+C · Python · TypeScript · SQL
 
 **Currently Learning**  
 Java
 
+**Frameworks & Libraries**  
+React · Next.js · Vitest · Pydantic · pandas
+
 **Tools & Technologies**  
-Git · Linux · Makefile · Poetry · Pydantic · pandas
+Git · Linux · Makefile · Poetry
 
 ## 💻 Projects
 
@@ -32,16 +38,16 @@ A collection of my projects from the 42 Tokyo Common Core, covering C programmin
 ## 🎓 Education
 
 **Waseda University**  
-B.A. in Human Sciences · 2025 – Present
+B.A. in Human Sciences · 2025 – Present  
+Minor in Software Engineering
 
 **42 Tokyo**  
 Software Engineering · 2026 – Present
 
 ## 📜 Certifications
 
+- Fundamental Information Technology Engineer Examination (FE)
 - Information Security Management Examination (SG)
-- JLPT N1
-- TOEFL iBT 96
 
 ## 🌏 Languages
 
@@ -52,4 +58,4 @@ Software Engineering · 2026 – Present
 ## 📫 Contact
 
 - Email: weiranzhou.moegi@gmail.com
-- LinkedIn：https://www.linkedin.com/in/weiran-zhou-24519b345/
+- [LinkedIn](https://www.linkedin.com/in/weiran-zhou-24519b345/)
